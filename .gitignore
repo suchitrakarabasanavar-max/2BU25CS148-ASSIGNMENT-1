@@ -10,3 +10,4 @@ __pycache__
 /webmake/package-lock.json
 /build
 /workspace.code-workspace
+.venv/
